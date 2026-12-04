@@ -3,24 +3,18 @@
   "docUrl": "",
   "posts": [
     {
-      "id": "2026-11-16-eksempel-pa-en-beretning",
-      "date": "2026-11-16",
-      "title": "Eksempel på en beretning",
-      "body": "Her kommer teksten din. Skriv nye beretninger på den skjulte skrivesiden, eller i Google Docs.\n\nAvsnitt skilles med en tom linje.",
+      "id": "2026-12-04-morgenbladet",
+      "date": "2026-12-04",
+      "title": "Morgenbladet",
+      "body": "Som om fredager ikke var bra nok fra før av er jeg så heldig å kunne få Morgenbladet på døra. De som kjenner meg vet at jeg lenge har slitt med å få avisen levert i postkassa. Jeg tok opp kampen sent i høst, uten stort hell, og har derfor innsett slaget som tapt. Det er derfor alltid ekstra spennende å titte på værmeldingen dagen før, da dette betyr om jeg får lest Morgenbladet fysisk eller digitalt denne uken. Ja, for uansett vær så legges avisen på toppen av trappa. Nok om det, for i dag kom den nogenlunde tørr inn døra. Til min store overraskelse er plutselig min barndomskultur representert på forsiden. Jeg lo og smilte mens jeg kastet avisen under armen og trasket avgårde til Realfagbygget. I dag var jeg tidlig på den og ble belønnet med en himmel satt i fyr. Merket da at dette skulle bli en grei dag. Selvom eksamen er om 3 dager og jeg står i fare for å stryke har ikke stresset tatt helt overhånd. Blir nok verst natten før, men så plutselig er det juleferie. Skal sies at dette er første julen jeg gruer meg litt til. Jeg gruer meg for å ikke ha det bra. Rart hvordan det henger sammen. Sånn har det blitt. Mens Asgeir og jeg krangler om hvilken kniv animasjon som er best, og hvordan Asgeir sin favoritt er akkurat den Morgenbladet valgte å trykke til sin forside, ler jeg høyt som jeg pleier når Asgeir og jeg prater sammen, kjenner jeg at det er godt å ha en så god venn, tenker jeg på låten Getting Better av The Beatles og hvordan jeg gikk fra å mene at de ikke er verden beste band til å høre på de daglig, ser jeg for meg et godt liv.",
       "images": [
-        { "src": "photos/08-havet.svg", "width": 600, "height": 800, "caption": "Eksempelbilde" },
-        { "src": "photos/02-morgenlys.svg", "width": 600, "height": 800 },
-        { "src": "photos/03-tur%20til%20fjells.svg", "width": 600, "height": 450 }
+        {
+          "src": "beretninger/2026-12-04-morgenbladet/01.jpg",
+          "width": 1500,
+          "height": 2000
+        }
       ],
-      "source": "eksempel"
-    },
-    {
-      "id": "2026-11-09-et-eldre-innlegg",
-      "date": "2026-11-09",
-      "title": "Et eldre innlegg",
-      "body": "Eldre beretninger havner lenger ned.",
-      "images": [],
-      "source": "eksempel"
+      "source": "skriv"
     }
   ]
 }
